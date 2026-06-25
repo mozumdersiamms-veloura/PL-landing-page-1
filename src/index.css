@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ebc073;
+  --color-on-primary: #412d00;
+  --color-background: #131411;
+  --color-on-surface: #e4e2dd;
+  --color-on-surface-variant: #d1c5b3;
+  --color-deep-forest: #1b3024;
+  --color-mid-forest: #233D2E;
+  --color-outline: #9a8f7f;
+  --color-outline-variant: #4e4638;
+  --color-gold-accent: #ebc073;
+  --color-surface-container-low: #1b1c19;
+
+  --spacing-margin-desktop: 48px;
+  --spacing-margin-mobile: 16px;
+  --spacing-container-max: 1280px;
+  --spacing-section-padding: 80px;
+
+  --font-headline-lg: "Libre Caslon Text", serif;
+  --font-display-lg: "Libre Caslon Text", serif;
+  --font-body-md: "Manrope", sans-serif;
+  --font-label-sm: "Manrope", sans-serif;
+  --font-title-md: "Manrope", sans-serif;
+
+  --animate-marquee: marquee 30s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+@utility text-headline-lg { font-size: 32px; line-height: 40px; font-weight: 400; }
+@utility text-headline-lg-mobile { font-size: 36px; line-height: 44px; font-weight: 400; }
+@utility text-display-lg { font-size: 64px; line-height: 72px; letter-spacing: -0.02em; font-weight: 400; }
+@utility text-body-md { font-size: 16px; line-height: 24px; font-weight: 400; }
+@utility text-body-lg { font-size: 18px; line-height: 28px; font-weight: 400; }
+@utility text-label-sm { font-size: 12px; line-height: 16px; letter-spacing: 0.05em; font-weight: 700; }
+@utility text-title-md { font-size: 20px; line-height: 28px; font-weight: 600; }
+
+body {
+    background-color: #131411;
+    color: #e4e2dd;
+    overflow-x: hidden;
+}
+
+.gilded-glow {
+    border: 1px solid rgba(184, 146, 74, 0.1);
+    box-shadow: 0 4px 30px -4px rgba(184, 146, 74, 0.05);
+    transition: all 0.3s ease;
+}
+
+.gilded-glow:hover {
+    border-color: rgba(184, 146, 74, 0.3);
+    box-shadow: 0 8px 40px -4px rgba(184, 146, 74, 0.1);
+    transform: translateY(-2px);
+}
+
+.gilded-glow-strong {
+    border: 1px solid rgba(184, 146, 74, 0.3);
+    box-shadow: 0 4px 30px -4px rgba(184, 146, 74, 0.1);
+}
+
+.hero-gradient {
+    background: radial-gradient(circle at top, rgba(27, 48, 36, 0.6) 0%, #131411 80%);
+}
+
+.nav-scrolled {
+    background-color: #131411;
+    border-bottom: 1px solid rgba(184, 146, 74, 0.2);
+}
